@@ -1,0 +1,11 @@
+# React / Node
+frontend/node_modules/
+frontend/build/
+
+# Python / Flask
+backend/__pycache__/
+backend/*.pyc
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

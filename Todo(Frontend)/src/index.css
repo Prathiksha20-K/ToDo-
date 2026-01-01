@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  background: linear-gradient(#330350, #251330);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
+}
+.app-container {
+  width: 700px;
+  background: #19042e;
+  padding: 30px 35px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.15);
+}
+.app-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px;
+  background: #19042e;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  border-radius: 5px;
+}
+
+.input-row select {
+  padding: 10px;
+  background: #19042e;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  border-radius: 5px;
+}
+
+.input-row button {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-row button:hover {
+  background: #1d4ed8;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  background: #19042e;
+  transition: 0.3s;
+}
+
+.task-item:hover {
+  border-color: #38bdf8;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 15px;
+}
+
+.status {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+.status.Started{
+  background: #16a34a;
+}
+.status.Pending {
+  background: #16a34a;
+}
+
+.status.Completed {
+  background: #22c55e;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 7px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
